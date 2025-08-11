@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+        crossorigin="anonymous" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <title>Portfolio - Dwi Ananta</title>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow">
+  <div class="container">
+    <a class="navbar-brand" href="#">Dwi Ananta</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">Tentang Saya</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projek">Projek</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- End Navbar -->
+
+<!-- Jumbotron -->
+<section class="jumbotron text-center">
+  <img src="assets/css/img/dode.jpg" alt="I Made Dwi Ananta Wijaya" width="200"
+       class="rounded-circle img-thumbnail shadow-sm">
+  <h1 class="display-4 mt-3">Dwi Ananta</h1>
+  <p class="lead">SISWA | PPLG</p>
+</section>
+<!-- End Jumbotron -->
+
+<!-- Tentang Saya -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row text-center mb-4">
+      <h2>Tentang Saya</h2>
+    </div>
+    <div class="row justify-content-center text-center">
+      <div class="col-md-4">
+        <p>Halo, saya I Made Dwi Ananta Wijaya.
+Saya bersekolah di SMK Pariwisata Triatma Jaya Badung dan mengambil jurusan PPLG (Pengembangan Perangkat Lunak dan Gim).</p>
+      </div>
+      <div class="col-md-4">
+        <p>Saya memiliki minat yang besar dalam dunia teknologi, khususnya dalam pengembangan aplikasi, desain web, dan pemrograman. Saya selalu berusaha untuk belajar hal baru dan meningkatkan kemampuan saya setiap harinya. Karena menurut saya kesuksesan bukan milik orang yang pintar, tapi milik mereka yang mau berusaha dan pantang menyerah.
+
+</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End Tentang Saya -->
+<!-- Projek -->
+<section id="projek" class="py-5 bg-light">
+  <div class="container">
+    <div class="row text-center mb-4">
+      <h2>Projek</h2>
+    </div>
+    <div class="row justify-content-center row-cols-1 row-cols-md-3 g-4 text-center">
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="assets/css/img/preview.png" class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">Aplikasi HYDROWASH</h5>
+            <p class="card-text">Aplikasi web hydrowash projek industri.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="assets/css/img/potofolio.png" class="card-img-top" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title">Portfolio Online</h5>
+            <p class="card-text">Website pribadi untuk menampilkan profil dan daftar karya.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End Projek -->
+
+
+<!-- kontak -->
+<section id="kontak" class="py-5">
+  <div class="container">
+    <div class="row text-center mb-4">
+      <h2>Kontak</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <div class="mb-3">
+            <label for="nama" class="form-label">Nama</label>
+            <input type="text" class="form-control" id="nama" placeholder="Masukkan nama Anda">
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Masukkan email Anda">
+          </div>
+          <div class="mb-3">
+            <label for="pesan" class="form-label">Pesan</label>
+            <textarea class="form-control" id="pesan" rows="4" placeholder="Tulis pesan Anda"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Kirim</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- akhir kontak -->
+
+<!-- footer -->
+<footer class="bg-dark text-white text-center py-3">
+  <p class="mb-0">&copy; 2025 Dwi Ananta. All rights reserved.</p>
+</footer>
+<!-- akhir footer -->
+
+
+<!-- Bootstrap Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+</html>
